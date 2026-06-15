@@ -1,0 +1,2 @@
+QUALITY_GATE_PRECOMMIT='test -s index.html && test -f README.md'
+QUALITY_GATE_PREPUSH='test -s index.html && test -f README.md'
